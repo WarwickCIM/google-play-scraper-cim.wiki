@@ -14,9 +14,9 @@ Creating a directed graph requires processing each CSV to get the form of initia
 
 You should then be able to use either a graphing library in Python, R, or your own language, or Gephi to explore the links.
 
-### A Python example
+### An example
 
-This assumes that you have already installed this package. 
+This assumes that you have already installed this package. The code will take a seed application and build a small network of associated applications. 
 
 ```python
 import networkx as nx
@@ -57,4 +57,4 @@ G = nx.from_pandas_edgelist(df, create_using=Graphtype)
 nx.write_gexf(G, os.path.join(os.getcwd(),"appecology.gexf"))
 ```
 
-The spreadsheet data enables further analysis of other aspects.
+The spreadsheet data enables further analysis of other aspects, such as associated developers. This method, with some tweaking to the method names, should be possible using the [DMI iTunes](https://pypi.org/project/itunes-app-scraper-dmi/) package. 
